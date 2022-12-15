@@ -1,5 +1,7 @@
 # mrVista Scripts
-Scripts contained within this folder can be used to automate the process of setting up a mrVista environment to analyse data.  Some user input is required for selecting which scans should be used, but on the whole as many elements as possible are automated.
+Scripts contained within this folder can be used to automate the process of setting up a mrVista environment to analyse data.  Some user input is required for selecting which scans should be used, and to check the alignment, but on the whole as many elements as possible are automated. 
+
+All of the stages that require user input are performed for all subjects first, before the more time-consuming parts (such as motion-correction) are carried out, so that you can leave the script running once you've dealt with the input for each subject.
 
 ## Step 1:
 *  Create a project-specific folder, i.e. this is the folder that will contain all your analysis files (data and Anatomy), for example: fMRImyExperiment
