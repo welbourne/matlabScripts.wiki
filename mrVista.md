@@ -8,7 +8,7 @@ All of the stages that require user input are performed for all subjects first, 
 
 ## Step 2:
 * Run script **setupAnalysisFolderStruct.m**
- * You will be prompted to enter the subject ID, and to select which scan sessions you want to setup as part of this project (follow the dialog prompts). Do this for each subject you want to set up a folder for (there is a prompt for whether more subjects should be added).
+ * You will be prompted to enter the subject ID, and to select which scan sessions you want to setup as part of this project (follow the dialog prompts). Do this for each subject you want to set up a folder for.
 
 ## Step 3:
 * Run the recon on your structural data with fsl (if not already done), this should be within a folder called FS_SUBJECTS in your Project folder. (I will soon add a script for automating this too).
