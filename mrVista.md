@@ -1,0 +1,3 @@
+I have created a number of matlab scripts to automate the process of setting up the required folder structures, processing structural images for mrVista use (following recon-all in fsl), and initialising mrVista sessions.
+
+All of these scripts require some user input at certain points, i.e. to point to folders or confirm alignments have been performed correctly, but for the most part these scripts will set up all of your experiment subjects one after another with very little effort on your part.
