@@ -18,8 +18,8 @@ All of the stages that require user input are performed for all subjects first, 
  * This uses the output of the fsl recon, so you need to have already done this. Will prompt for subject ID, and the location of their FS_SUBJECTs folder.
 
 ## Step 5:
-* Run **runInit_To_Gray.m** by calling the following in matlab: 
- `logProcessing = runInit_To_gray([optional Input to project folder path])`
+* Run **runInit_To_GrayView.m** by calling the following in matlab: 
+ `logProcessing = runInit_To_GrayView([optional Input to project folder path])`
 * For all subjects in the project folder (created in Step 2), this script will setup the mrVista sessions and do all the steps including creating the gray view.
 * User input is required to check the alignment of the inplane to structural for each subject/session, and then once this is done it requires no further input while motion correction etc is performed.
 * It does not automatically setup any coherance params, so if this is needed you may need to modify the script (or create another to do this after the session is created).
